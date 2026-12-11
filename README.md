@@ -22,6 +22,7 @@
   <img src="https://img.shields.io/badge/Supabase-Production_Data-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase production data">
   <img src="https://img.shields.io/badge/Node.js-24-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 24">
   <img src="https://img.shields.io/badge/Security-Roadmap_Active-B91C1C?style=flat-square&logo=githubsecuritylab&logoColor=white" alt="Security roadmap active">
+  <img src="https://img.shields.io/badge/Worldline-1.048596-111827?style=flat-square" alt="Worldline 1.048596">
 </p>
 
 <p align="center">
@@ -29,6 +30,8 @@
 </p>
 
 ---
+
+> *Built in the spirit of the Future Gadget Lab: converging anime craft, front/back embroidery previews, and staged security controls onto worldline `1.048596`.*
 
 ## Product preview
 
@@ -214,3 +217,7 @@ Report suspected vulnerabilities privately according to [SECURITY.md](SECURITY.m
 ## Licensing and artwork
 
 No open-source license has been selected. Anime names, logos, artwork, and other third-party assets remain the property of their respective owners. This student prototype does not claim affiliation or commercial licensing. Record the source, owner, license, and allowed use of every production asset before launch.
+
+---
+
+*Future Gadget Lab · Divergence 1.048596 · El Psy Kongroo.*
